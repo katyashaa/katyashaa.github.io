@@ -28,6 +28,15 @@ me=x.createElement(pe),me.async=1,me.src=r,nt=x.getElementsByTagName(pe)[0],me.a
 (window, document, 'script', 'https://abt.s3.yandex.net/expjs/latest/exp.js', 'ymab');
 ymab('metrika.114909808', 'init'/*, {clientFeatures}, {callback}*/);
 </script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        if (new URLSearchParams(location.search).get('hotel_contact_label') !== 'b') return;
+
+        document.querySelectorAll('.main-menu a[href="./contact.html"], #mobile-menu-wrap a[href="./contact.html"]').forEach(function (link) {
+            link.textContent = 'Связаться с отелем';
+        });
+    });
+</script>
 </head>
 
 <body>
